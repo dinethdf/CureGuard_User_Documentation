@@ -1,4 +1,4 @@
-# CureGuard_User_Documentation-
+# CureGuard_User_Documentation
 H F D D Fonseka
 
 # CureGuard – User Documentation
